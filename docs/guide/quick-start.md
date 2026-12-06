@@ -1,11 +1,11 @@
 ---
 title: 第一次游玩
-description: 在 LingChat v0.5 中配置大模型 API Key 并开始第一次对话。
+description: 在 LingChat 中配置大模型 API Key 并开始第一次对话。
 ---
 
 # 第一次游玩
 
-本页引导你完成首次启动、熟悉设置界面，帮助你快速上手 LingChat。
+本页引导你完成首次启动、熟悉设置界面，帮助你快速上手 LingChat。以下步骤以 v0.6.0beta1 预发布版为例，正式版的设置项可能略有不同。
 
 ## 1. 准备工作
 ### 1.1 申请大模型 API Key
