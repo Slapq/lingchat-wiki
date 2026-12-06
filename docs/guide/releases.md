@@ -3,11 +3,10 @@
 本页面完整记录了 LingChat 从孵化至今的各个重大版本发布与架构演进里程碑。
 
 <ReleaseCard
-  version="v0.6.0"
-  date="2026"
+  version="v0.6.0beta1"
+  date="2026-11-07"
   title="动态 Live2D · 自定义摸摸 · MC 女仆联动 · TODO 增强 · 语音聊天 · 自动纠错"
-  badge="New Release"
-  :isLatest="true"
+  badge="预发布"
 >
 
 #### 🌟 核心亮点
@@ -33,9 +32,10 @@
 
 <ReleaseCard
   version="v0.5.2"
-  date=" 2026-09-13"
+  date="2026-09-13"
   title="语音克隆 TTS · 原生多模态识图 · 超级插件 · iOS 支持"
-  badge="TTS & Multimodal"
+  badge="最新正式版"
+  :isLatest="true"
 >
 
 #### 🌟 核心亮点
